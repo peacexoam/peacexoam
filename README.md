@@ -1,6 +1,5 @@
 **<h1 data-importer="text" align="center">Hey 👋What's Up?</h1>
 
-###
 
 <div data-importer="techs" align="center">
   <img src="https://skillicons.dev/icons?i=py" height="60" alt="python logo"  />
@@ -44,7 +43,6 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/canva/canva-original.svg" height="60" alt="canva logo"  />
 </div>
 
-###
 
 <div data-importer="socials" align="center">
   <a href="www.linkedin.com/in/muhammad-iqbal-nazrudin" target="_blank">
@@ -58,5 +56,21 @@
   </a>
 </div>
 
-###
-**
+
+<div data-importer="stats" align="center">
+  <img src="https://streak-stats.demolab.com?user=peacexoam&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5&order=3" height="150" alt="streak graph"  />
+  <img src="https://raw.githubusercontent.com/peacexoam/peacexoam/trophy-output/trophy.svg?theme=dracula&column=-1&row=1&margin-w=8&margin-h=8&no-bg=false&no-frame=false&order=4" height="150" alt="trophy graph"  />
+</div>
+
+<br clear="both">
+
+<picture data-importer="pacman">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/peacexoam/peacexoam/pacman-output/pacman-contribution-graph-dark.svg?game=pacman">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/peacexoam/peacexoam/pacman-output/pacman-contribution-graph.svg?game=pacman">
+  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/peacexoam/peacexoam/pacman-output/pacman-contribution-graph.svg?game=pacman">
+</picture>
+
+<br clear="both">
+
+<img data-importer="snake" src="https://raw.githubusercontent.com/peacexoam/peacexoam/snake-output/snake.svg" alt="Snake animation" />
+
